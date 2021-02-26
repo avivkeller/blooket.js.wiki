@@ -1,0 +1,2 @@
+`Blooket.JS` by `RedYetiDev`,
+This software is licensed under a `MPL 2.0 Open Source License`. All copies of this software MUST have the LICENSE file attached, if not, the software WILL be removed for Copyright Infringement.
