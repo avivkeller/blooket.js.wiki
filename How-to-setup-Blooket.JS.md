@@ -8,10 +8,6 @@ var game = new Blooket()
 Let's Talk about this: 
 > var game = new Blooket()
 
-The `new Blooket()` specifies that `Blooket` is a constructor, and `game` is an instance of `Blooket`
-
-If you don't understand the line above, take a look at the `Understanding blooket.js`, or you pretend that the line above makes perfect cents. 😉 
-
 You can add options when running `var game = new Blooket()`, like so:
 ```js
 var game = new Blooket({
